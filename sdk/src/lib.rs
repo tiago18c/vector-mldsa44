@@ -55,9 +55,6 @@ enum Instruction {
             interpolated_intent = "Verify ML-DSA-44 signature by vector ${accounts.vector}"
         ))
     )]
-    Verify {
-        #[cfg_attr(feature = "idl", codama(display(skip = always)))]
-        signature: [u8; 2420],
-    } = 0,
+    Verify { signature: [u8; 2420] } = 0,
 }
 const _: () = assert!(size_of::<Instruction>() == 1 + SIGNATURE_LEN);
