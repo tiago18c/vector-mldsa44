@@ -7,7 +7,7 @@ A [Vector](https://github.com/blueshift-gg/vector) account controlled by an ML-D
 
 | | |
 |---|---|
-| Program ID | `MLDSA44TaUaTDm3hyxNPM5JTq4ZnjVLeRKicWeXuWzA` |
+| Program ID | `CV6eQx6vqekX8jtnojtiXKWDQJ6iCu5iFLeCpkQTzKG3` |
 | Identity | the 1,312-byte public key, then 20,544 bytes prepared from it |
 | Signature | 2,420 bytes, SHAKE128/256, empty context |
 | The key signs | `"vector:" \|\| message` |

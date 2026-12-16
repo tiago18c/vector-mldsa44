@@ -11,7 +11,7 @@ use vector_signer::{signed, SignError, VectorSigner};
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-mldsa44");
-declare_id!("MLDSA44TaUaTDm3hyxNPM5JTq4ZnjVLeRKicWeXuWzA");
+declare_id!("CV6eQx6vqekX8jtnojtiXKWDQJ6iCu5iFLeCpkQTzKG3");
 
 /// Length of a public key: what an account is created with.
 pub const PUBLIC_KEY_LEN: usize = 1_312;
