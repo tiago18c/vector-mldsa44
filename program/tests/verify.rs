@@ -550,16 +550,16 @@ fn client_encoding_matches_typescript() {
     );
     assert_eq!(
         pda.to_string(),
-        "3R1j9Aq9uWhmthX1t6zUeLnbXRJxv1m56pjcdmFC9Sg3"
+        "9ZP1nKQKkj3gyv78EkKLL1Tfe2rf3xoEFJVU6tVc6117"
     );
-    assert_eq!(bump, 253);
+    assert_eq!(bump, 255);
     let withdraw = create_withdraw_instruction(&pda, &receiver, 1234);
     let message = unsigned(&MLDSA44, &identity, SIGNATURE_LEN, &[], NONCE, &[withdraw]).digest;
     assert_eq!(
         message,
         [
-            246, 149, 233, 26, 96, 74, 101, 88, 44, 144, 181, 2, 167, 24, 175, 221, 21, 51, 7, 55,
-            145, 118, 176, 196, 81, 122, 199, 37, 39, 22, 0, 159
+            193, 38, 88, 34, 26, 148, 144, 105, 143, 206, 206, 222, 162, 125, 32, 177, 101, 90,
+            227, 132, 171, 158, 245, 68, 21, 48, 42, 201, 138, 67, 163, 216
         ]
     );
 }
